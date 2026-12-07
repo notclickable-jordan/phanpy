@@ -336,7 +336,6 @@ These are self-hosted by other wonderful folks.
 - [phanpy.vmst.io](https://phanpy.vmst.io/) by [@vmstan@vmst.io](https://vmst.io/@vmstan)
 - [phanpy.linuxusers.in](https://phanpy.linuxusers.in) by [@dharmik@linuxusers.in](https://linuxusers.in/dharmik)
 - [phanpy.blablalinux.be](https://phanpy.blablalinux.be) by [@blablalinux@mastodon.blablalinux.be](https://mastodon.blablalinux.be/@blablalinux)
-- [fedi.woodpeckersnest.space](https://fedi.woodpeckersnest.space) by [@roughnecks@mastodon.social](https://mastodon.social/@roughnecks)
 
 > Note: Add yours by creating a pull request.
 
@@ -553,7 +552,7 @@ All design files are in the [`design`](design/) folder.
           <br />
           <sub><b>(A.Mason)</b></sub></a>
         <br />
-        <sub><b>2646 words</b></sub>
+        <sub><b>2702 words</b></sub>
         <br /><sub><b><code title="Polish">pl</code></b></sub>
       </td>
       <td align="center" valign="top">
